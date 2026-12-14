@@ -1,0 +1,305 @@
+{
+  "version": 1,
+  "sources": {
+    "drums": {
+      "name": "Virtuosity Drums (lofi mic position)",
+      "authors": "Versilian Studios and Karoryfer Samples",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/sfzinstruments/virtuosity_drums",
+      "raw": "https://raw.githubusercontent.com/sfzinstruments/virtuosity_drums/master/Samples/"
+    },
+    "bass": {
+      "name": "D. Smolken Double Bass (pizzicato)",
+      "authors": "Dan Smolken (via sfzinstruments)",
+      "license": "CC0-1.0",
+      "homepage": "https://github.com/sfzinstruments/dsmolken.double-bass",
+      "raw": "https://raw.githubusercontent.com/sfzinstruments/dsmolken.double-bass/master/"
+    }
+  },
+  "drums": {
+    "kick": [
+      {
+        "file": "drums/kick_v1_r1.flac",
+        "vel": 1,
+        "rr": 1,
+        "source": "lofi/kick/lofi_kick_snon_vl2_rr1.flac"
+      },
+      {
+        "file": "drums/kick_v1_r2.flac",
+        "vel": 1,
+        "rr": 2,
+        "source": "lofi/kick/lofi_kick_snon_vl2_rr2.flac"
+      },
+      {
+        "file": "drums/kick_v2_r1.flac",
+        "vel": 2,
+        "rr": 1,
+        "source": "lofi/kick/lofi_kick_snon_vl3_rr1.flac"
+      },
+      {
+        "file": "drums/kick_v2_r2.flac",
+        "vel": 2,
+        "rr": 2,
+        "source": "lofi/kick/lofi_kick_snon_vl3_rr2.flac"
+      },
+      {
+        "file": "drums/kick_v3_r1.flac",
+        "vel": 3,
+        "rr": 1,
+        "source": "lofi/kick/lofi_kick_snon_vl4_rr1.flac"
+      },
+      {
+        "file": "drums/kick_v3_r2.flac",
+        "vel": 3,
+        "rr": 2,
+        "source": "lofi/kick/lofi_kick_snon_vl4_rr2.flac"
+      }
+    ],
+    "snare": [
+      {
+        "file": "drums/snare_v1_r1.flac",
+        "vel": 1,
+        "rr": 1,
+        "source": "lofi/snare/lofi_snare_center_vl6.flac"
+      },
+      {
+        "file": "drums/snare_v1_r2.flac",
+        "vel": 1,
+        "rr": 2,
+        "source": "lofi/snare/lofi_snare_center_vl9.flac"
+      },
+      {
+        "file": "drums/snare_v2_r1.flac",
+        "vel": 2,
+        "rr": 1,
+        "source": "lofi/snare/lofi_snare_center_vl22.flac"
+      },
+      {
+        "file": "drums/snare_v2_r2.flac",
+        "vel": 2,
+        "rr": 2,
+        "source": "lofi/snare/lofi_snare_center_vl25.flac"
+      },
+      {
+        "file": "drums/snare_v3_r1.flac",
+        "vel": 3,
+        "rr": 1,
+        "source": "lofi/snare/lofi_snare_center_vl33.flac"
+      },
+      {
+        "file": "drums/snare_v3_r2.flac",
+        "vel": 3,
+        "rr": 2,
+        "source": "lofi/snare/lofi_snare_center_vl36.flac"
+      }
+    ],
+    "rim": [
+      {
+        "file": "drums/rim_v1_r1.flac",
+        "vel": 1,
+        "rr": 1,
+        "source": "lofi/snare/lofi_snare_crossstick_vl4.flac"
+      },
+      {
+        "file": "drums/rim_v2_r1.flac",
+        "vel": 2,
+        "rr": 1,
+        "source": "lofi/snare/lofi_snare_crossstick_vl10.flac"
+      },
+      {
+        "file": "drums/rim_v3_r1.flac",
+        "vel": 3,
+        "rr": 1,
+        "source": "lofi/snare/lofi_snare_crossstick_vl15.flac"
+      }
+    ],
+    "hat": [
+      {
+        "file": "drums/hat_v1_r1.flac",
+        "vel": 1,
+        "rr": 1,
+        "source": "lofi/hh/lofi_hh_closed_vl1_rr1.flac"
+      },
+      {
+        "file": "drums/hat_v1_r2.flac",
+        "vel": 1,
+        "rr": 2,
+        "source": "lofi/hh/lofi_hh_closed_vl1_rr2.flac"
+      },
+      {
+        "file": "drums/hat_v2_r1.flac",
+        "vel": 2,
+        "rr": 1,
+        "source": "lofi/hh/lofi_hh_closed_vl3_rr1.flac"
+      },
+      {
+        "file": "drums/hat_v2_r2.flac",
+        "vel": 2,
+        "rr": 2,
+        "source": "lofi/hh/lofi_hh_closed_vl3_rr2.flac"
+      },
+      {
+        "file": "drums/hat_v3_r1.flac",
+        "vel": 3,
+        "rr": 1,
+        "source": "lofi/hh/lofi_hh_closed_vl4_rr1.flac"
+      },
+      {
+        "file": "drums/hat_v3_r2.flac",
+        "vel": 3,
+        "rr": 2,
+        "source": "lofi/hh/lofi_hh_closed_vl4_rr2.flac"
+      }
+    ],
+    "ohat": [
+      {
+        "file": "drums/ohat_v1_r1.flac",
+        "vel": 1,
+        "rr": 1,
+        "source": "lofi/hh/lofi_hh_half_vl2_rr1.flac"
+      },
+      {
+        "file": "drums/ohat_v2_r1.flac",
+        "vel": 2,
+        "rr": 1,
+        "source": "lofi/hh/lofi_hh_half_vl3_rr1.flac"
+      },
+      {
+        "file": "drums/ohat_v3_r1.flac",
+        "vel": 3,
+        "rr": 1,
+        "source": "lofi/hh/lofi_hh_half_vl4_rr1.flac"
+      }
+    ],
+    "ride": [
+      {
+        "file": "drums/ride_v1_r1.flac",
+        "vel": 1,
+        "rr": 1,
+        "source": "lofi/ride/lofi_ride_ride_vl1_rr1.flac"
+      },
+      {
+        "file": "drums/ride_v2_r1.flac",
+        "vel": 2,
+        "rr": 1,
+        "source": "lofi/ride/lofi_ride_ride_vl2_rr1.flac"
+      },
+      {
+        "file": "drums/ride_v3_r1.flac",
+        "vel": 3,
+        "rr": 1,
+        "source": "lofi/ride/lofi_ride_ride_vl3_rr1.flac"
+      }
+    ]
+  },
+  "bass": [
+    {
+      "file": "bass/pizz_eb1_v2.flac",
+      "midi": 27,
+      "vel": 2,
+      "source": "pizz/pizz_eb1_ma.wav"
+    },
+    {
+      "file": "bass/pizz_eb1_v3.flac",
+      "midi": 27,
+      "vel": 3,
+      "source": "pizz/pizz_eb1_fa.wav"
+    },
+    {
+      "file": "bass/pizz_g1_v2.flac",
+      "midi": 31,
+      "vel": 2,
+      "source": "pizz/pizz_g1_ma.wav"
+    },
+    {
+      "file": "bass/pizz_g1_v3.flac",
+      "midi": 31,
+      "vel": 3,
+      "source": "pizz/pizz_g1_fa.wav"
+    },
+    {
+      "file": "bass/pizz_bb1_v2.flac",
+      "midi": 34,
+      "vel": 2,
+      "source": "pizz/pizz_bb1_ma.wav"
+    },
+    {
+      "file": "bass/pizz_bb1_v3.flac",
+      "midi": 34,
+      "vel": 3,
+      "source": "pizz/pizz_bb1_fa.wav"
+    },
+    {
+      "file": "bass/pizz_d2_v2.flac",
+      "midi": 38,
+      "vel": 2,
+      "source": "pizz/pizz_d2_ma.wav"
+    },
+    {
+      "file": "bass/pizz_d2_v3.flac",
+      "midi": 38,
+      "vel": 3,
+      "source": "pizz/pizz_d2_fa.wav"
+    },
+    {
+      "file": "bass/pizz_f2_v2.flac",
+      "midi": 41,
+      "vel": 2,
+      "source": "pizz/pizz_f2_ma.wav"
+    },
+    {
+      "file": "bass/pizz_f2_v3.flac",
+      "midi": 41,
+      "vel": 3,
+      "source": "pizz/pizz_f2_fa.wav"
+    },
+    {
+      "file": "bass/pizz_a2_v2.flac",
+      "midi": 45,
+      "vel": 2,
+      "source": "pizz/pizz_a2_ma.wav"
+    },
+    {
+      "file": "bass/pizz_a2_v3.flac",
+      "midi": 45,
+      "vel": 3,
+      "source": "pizz/pizz_a2_fa.wav"
+    },
+    {
+      "file": "bass/pizz_c3_v2.flac",
+      "midi": 48,
+      "vel": 2,
+      "source": "pizz/pizz_c3_ma.wav"
+    },
+    {
+      "file": "bass/pizz_c3_v3.flac",
+      "midi": 48,
+      "vel": 3,
+      "source": "pizz/pizz_c3_fa.wav"
+    },
+    {
+      "file": "bass/pizz_e3_v2.flac",
+      "midi": 52,
+      "vel": 2,
+      "source": "pizz/pizz_e3_ma.wav"
+    },
+    {
+      "file": "bass/pizz_e3_v3.flac",
+      "midi": 52,
+      "vel": 3,
+      "source": "pizz/pizz_e3_fa.wav"
+    },
+    {
+      "file": "bass/pizz_g3_v2.flac",
+      "midi": 55,
+      "vel": 2,
+      "source": "pizz/pizz_g3_ma.wav"
+    },
+    {
+      "file": "bass/pizz_g3_v3.flac",
+      "midi": 55,
+      "vel": 3,
+      "source": "pizz/pizz_g3_fa.wav"
+    }
+  ]
+}
