@@ -35,6 +35,23 @@ export function Toast() {
   return <div className={cx('toast', msg && 'show')} role="status">{msg}</div>;
 }
 
+/** Shown on phones and tablets only (by CSS): Woodshed is laid out for a computer. */
+export function DeviceNotice() {
+  const dismissed = useUi((u) => u.deviceNoticeDismissed);
+  if (dismissed) return null;
+  return (
+    <div className="device-notice" role="note">
+      <p>
+        <strong>Best on a computer.</strong> Woodshed is made for a laptop or desktop. On a phone or tablet, the step
+        grids are too small to use.
+      </p>
+      <Btn kind="ghost" onClick={() => uiStore.set({ deviceNoticeDismissed: true })}>
+        Got it
+      </Btn>
+    </div>
+  );
+}
+
 function download(blob: Blob, name: string) {
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');

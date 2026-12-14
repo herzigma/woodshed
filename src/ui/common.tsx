@@ -5,12 +5,20 @@ export function cx(...c: (string | false | null | undefined)[]) {
   return c.filter(Boolean).join(' ');
 }
 
-/** Render **bold** markup from lesson text. */
+/** Render **bold** and *italic* markup from lesson text. */
 export function Rich({ text }: { text: string }) {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
+  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*\s][^*]*\*)/g);
   return (
     <>
-      {parts.map((p, i) => (p.startsWith('**') ? <strong key={i}>{p.slice(2, -2)}</strong> : <span key={i}>{p}</span>))}
+      {parts.map((p, i) =>
+        p.startsWith('**') ? (
+          <strong key={i}>{p.slice(2, -2)}</strong>
+        ) : p.length > 2 && p.startsWith('*') && p.endsWith('*') ? (
+          <em key={i}>{p.slice(1, -1)}</em>
+        ) : (
+          <span key={i}>{p}</span>
+        ),
+      )}
     </>
   );
 }

@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useRef } from 'react';
 import { engine } from './audio/engine';
 import { songStore, uiStore, useUi } from './state/store';
 import { pocketEngine } from './pocket/engine';
@@ -14,7 +14,7 @@ import { Practice } from './ui/Practice';
 import { leavePractice } from './practice/session';
 import { Layers } from './ui/Layers';
 import { MelodySection } from './ui/MelodySection';
-import { Toast, TopBar, Welcome, showAbout } from './ui/TopBar';
+import { DeviceNotice, Toast, TopBar, Welcome, showAbout } from './ui/TopBar';
 import { TransportBar } from './ui/TransportBar';
 import { VibeSection } from './ui/VibeSection';
 
@@ -50,6 +50,7 @@ if (openedFromShare) uiStore.set({ mode: 'stylus', welcomed: true });
 
 export default function App() {
   const mode = useUi((u) => u.mode);
+  const lastMode = useRef(mode);
   useShortcuts();
   useEffect(() => {
     // A share link loads once; drop it from the address bar so reloads keep local edits.
@@ -61,11 +62,15 @@ export default function App() {
     else pocketEngine.deactivate();
     // Leaving Practice gives you your own beat back.
     if (mode !== 'practice') leavePractice();
+    // Each mode is its own page: open it at the top, where its first step is.
+    if (lastMode.current !== mode) window.scrollTo(0, 0);
+    lastMode.current = mode;
   }, [mode]);
   if (mode === 'stylus') {
     return (
       <div className="app stylus">
         <TopBar />
+        <DeviceNotice />
         <PocketApp />
         <Welcome />
         <Toast />
@@ -75,6 +80,7 @@ export default function App() {
   return (
     <div className={cx('app', mode)}>
       <TopBar />
+      <DeviceNotice />
       <div className="main">
         <div className="work">
           <TransportBar />

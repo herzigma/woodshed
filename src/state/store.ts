@@ -136,6 +136,8 @@ export interface UiState {
   showAllNotes: boolean;
   advanced: boolean; // show detail controls (mixer, nudge, etc.)
   welcomed: boolean;
+  /** The phone/tablet "best on a computer" notice was dismissed. */
+  deviceNoticeDismissed: boolean;
 }
 
 function loadUi(): UiState {
@@ -152,6 +154,7 @@ function loadUi(): UiState {
     showAllNotes: false,
     advanced: false,
     welcomed: false,
+    deviceNoticeDismissed: false,
   };
   try {
     const raw = localStorage.getItem(LS_UI);

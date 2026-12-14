@@ -7,7 +7,7 @@
   --line2: #4b3d31;
   --text: #f3e9db;
   --muted: #b3a491;
-  --dim: #77685a;
+  --dim: #9a8a78;
   --drums: #f2a54a;
   --bass: #ec7a5f;
   --chords: #b893ff;
@@ -1224,6 +1224,27 @@ input[type='range']::-moz-range-thumb {
   opacity: 1;
   transform: translate(-50%, 0);
 }
+
+/* Phones and tablets: Woodshed is laid out for a computer, so say so once. */
+.device-notice {
+  display: none;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 20px;
+  background: var(--panel);
+  border-bottom: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 13px;
+}
+.device-notice p {
+  margin: 0;
+  flex: 1;
+}
+@media (max-width: 899px), (pointer: coarse) {
+  .device-notice {
+    display: flex;
+  }
+}
 .welcome {
   position: fixed;
   inset: 0;
@@ -2109,4 +2130,24 @@ input[type='range']::-moz-range-thumb {
   margin: 0;
   font-size: 13px;
   color: var(--muted);
+}
+
+/* Reduced motion: no looping pulses or flashes. Pulsing highlights become steady outlines, so the cue stays. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .pulse {
+    box-shadow: 0 0 0 3px rgba(242, 211, 107, 0.55);
+  }
+  .rec.live {
+    box-shadow: 0 0 0 3px rgba(224, 96, 79, 0.45);
+  }
+  .skey.next {
+    box-shadow: 0 0 0 3px var(--vibe);
+  }
 }
